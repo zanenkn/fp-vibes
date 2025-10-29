@@ -29,7 +29,7 @@ const TaskListPage = () => {
       <AddTaskForm onAddTask={handleAddTask} />
 
       <Box>
-        <Heading size="md" mb={4}>
+        <Heading size="md" mb={4} data-cy="tasks-count">
           Your Tasks ({tasks.length})
         </Heading>
         <TaskList

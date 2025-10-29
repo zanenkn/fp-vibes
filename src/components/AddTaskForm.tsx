@@ -39,6 +39,7 @@ const AddTaskForm = ({ onAddTask, isLoading }: AddTaskFormProps) => {
       borderColor="gray.200"
       borderRadius="md"
       shadow="sm"
+      data-cy="add-task-form"
     >
       <VStack gap={4} align="stretch">
         <Box>
@@ -50,6 +51,8 @@ const AddTaskForm = ({ onAddTask, isLoading }: AddTaskFormProps) => {
             onChange={(e) => setTitle(e.target.value)}
             placeholder="Enter task title..."
             disabled={isLoading}
+            data-cy="task-title-input"
+            required
           />
         </Box>
 
@@ -63,10 +66,16 @@ const AddTaskForm = ({ onAddTask, isLoading }: AddTaskFormProps) => {
             placeholder="Enter task description..."
             rows={3}
             disabled={isLoading}
+            data-cy="task-description-input"
           />
         </Box>
 
-        <Button type="submit" colorScheme="blue" disabled={isLoading}>
+        <Button
+          type="submit"
+          colorScheme="blue"
+          disabled={isLoading}
+          data-cy="add-task-button"
+        >
           {isLoading ? "Adding..." : "Add Task"}
         </Button>
       </VStack>

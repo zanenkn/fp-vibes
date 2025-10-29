@@ -28,7 +28,7 @@ const TaskList = ({
   if (tasks.length === 0) {
     return (
       <Center py={8}>
-        <Text fontSize="lg" color="gray.500">
+        <Text fontSize="lg" color="gray.500" data-cy="no-tasks-message">
           No tasks yet. Create your first task!
         </Text>
       </Center>
@@ -36,7 +36,7 @@ const TaskList = ({
   }
 
   return (
-    <VStack gap={3} align="stretch" w="100%">
+    <VStack gap={3} align="stretch" w="100%" data-cy="task-list">
       {tasks.map((task) => (
         <TaskItem
           key={task.id}
